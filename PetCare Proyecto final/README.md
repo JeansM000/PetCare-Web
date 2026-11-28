@@ -1,5 +1,10 @@
 # PetCare Web
 
+## Integrantes
+- Juan José Jordán Quejada
+- Jeans Piaget Murillo Caicedo
+
+
 Aplicación Blazor Web App sobre .NET 10 para gestionar usuarios, servicios veterinarios, hospitalizaciones, inventario y facturación.
 
 ## Requisitos
